@@ -103,9 +103,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     DSPVolumeSynchronizer
 
-# LunarisDolby
+# ZeroDolby
 PRODUCT_PACKAGES += \
-    LunarisDolby
+    ZeroDolby
 
 # Dolby Proprietary blobs
 PRODUCT_COPY_FILES += \
